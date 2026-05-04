@@ -13,7 +13,7 @@ Contact: filipdantonijevic@gmail.com
 ---
 
 ## Tech Stack
-- Languages: C#, C++, Python, JavaScript
+- Languages: C++, C#, C, Python, Java, JavaScript
 - Frameworks: .NET, Angular, React
 - Tools: Unity, Godot, MySQL, Git
 
